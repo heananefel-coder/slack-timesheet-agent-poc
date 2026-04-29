@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(claude-api)",
+      "Skill(claude-api:*)",
+      "Bash(npm install *)",
+      "Bash(node --check src/index.js src/agent/orchestrator.js src/slack/events.js src/config/fieldMap.js src/utils/logger.js)",
+      "Bash(timeout 5 node src/index.js)",
+      "Bash(node --check src/salesforce/auth.js src/salesforce/queries.js src/agent/tools.js src/agent/handlers.js src/agent/orchestrator.js)",
+      "Bash(node --check src/utils/dateHelpers.js src/salesforce/timecards.js src/agent/tools.js src/agent/handlers.js)",
+      "Bash(sf project *)",
+      "Bash(node --check src/agent/handlers.js src/agent/tools.js src/salesforce/queries.js src/salesforce/timecards.js)"
+    ]
+  }
+}
