@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.pem
+*.key
+certs/
+.DS_Store
+dist/
+.sfdx/
+.sf/
